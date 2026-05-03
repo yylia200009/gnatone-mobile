@@ -1,0 +1,1 @@
+export { DoctorCabinetPage } from './ui/DoctorCabinetPage';
